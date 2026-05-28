@@ -62,15 +62,5 @@ public class BurgerTests {
         burger.setBuns(bunMock);
         burger.addIngredient(ingredientMock);
         Assert.assertEquals("Структура чека неверна",expectedReceipt,burger.getReceipt());
-
-
     }
-
-
-
-
-
-
-
-
 }

@@ -5,8 +5,6 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 import org.mockito.Mockito;
-
-
 import java.util.List;
 
 import static praktikum.TestData.DELTA;
@@ -45,7 +43,5 @@ public class BurgerParameterizedTests {
             burger.addIngredient(ingredientMock);
         }
         Assert.assertEquals("Цена рассчитана неверно", expectedPrice, burger.getPrice(), DELTA);
-
     }
-
 }
